@@ -1,0 +1,13 @@
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.swp
+*.db
+*.DS_Store
+*.log
+.env
+appsettings.Development.json
